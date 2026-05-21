@@ -1,0 +1,50 @@
+{
+  "examples": [
+    {
+      "name": "Crear producto",
+      "method": "POST",
+      "url": "http://localhost:8080/product",
+      "body": {
+        "name": "Elotes",
+        "price": 0.1
+      }
+    },
+    {
+      "name": "Listar productos",
+      "method": "GET",
+      "url": "http://localhost:8080/product"
+    },
+    {
+      "name": "Buscar producto por ID",
+      "method": "GET",
+      "url": "http://localhost:8080/product/1"
+    },
+    {
+      "name": "Actualizar producto",
+      "method": "PUT",
+      "url": "http://localhost:8080/product/1",
+      "body": {
+        "price": 10.5,
+        "quantity": 20
+      }
+    },
+    {
+      "name": "Crear carrito",
+      "method": "POST",
+      "url": "http://localhost:8080/cart",
+      "body": {
+        "cartItems": [
+          {
+            "productId": 1,
+            "quantity": 5
+          }
+        ]
+      }
+    },
+    {
+      "name": "Buscar carrito por ID",
+      "method": "GET",
+      "url": "http://localhost:8080/cart/1"
+    }
+  ]
+}
